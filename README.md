@@ -2,7 +2,7 @@
 
 Product engineer, shipping to 2M+ users in prod.
 
-**Bugs I dug to the root cause and fixed upstream**
+**Bugs I dug to the root cause and fixed upstream across Supabase, React, TanStack core orgs and libraries**
 - react-hook-form [#14121](https://github.com/react-hook-form/react-hook-form/pull/14121) · merged · `dirtyFields` broken by File defaults
 - Supabase postgres-meta [#1129](https://github.com/supabase/postgres-meta/pull/1129) · generated pydantic models rejected every JSON column; ported into the Supabase SDK with credit
 - React [#37630](https://github.com/react/react/pull/37630) · server-rendered `<body>` thrown away when `<head>` suspends during hydration
