@@ -16,4 +16,9 @@ Product engineer, shipping to 2M+ users in prod.
 - [Thrum](https://www.thrum.run) · workflows, forms and CRM for small businesses, solo
 - A page-turn engine that runs on the compositor · not public yet
 
+**About me**
+- Formidable learner, high agency builder
+- Happy to team up on something real
+- Can't pick between tea and coffee. Can you?
+
 [hzahar.com](https://hzahar.com) · [dev.to](https://dev.to/hzahar) · [X](https://x.com/hzaharr)
