@@ -1,57 +1,19 @@
-# Hi there.. I'm Hassan Zahar
+### Hassan Zahar Rifat
 
-## I'm a Learner and Doer !!
+I build and ship product software: a page builder at my day job, my own products on the side, and fixes upstream in the libraries I depend on.
 
-- 🌱 I’m currently exploring SaaS platforms
-- 👀 Interested in Cloud technologies
-- 👯 Looking forward to collaborating with other developers
-- 🥅 2026 Goal: Contribute to SaaS projects
-- ⚡ Fun fact: Love both tea and coffee. What about you?
+**Now**
+- Core engineer on a page builder used by 2M+ people: popup builder, dynamic content, page versioning, and its admin dashboard
+- Building [Thrum](https://www.thrum.run), a workflow, forms and CRM platform for small businesses, solo
 
----
+**Upstream**
+- react-hook-form: [keep File and Blob values whole in dirtyFields](https://github.com/react-hook-form/react-hook-form/pull/14121) (merged)
+- Supabase Studio: [highlight the right line when a selected query errors](https://github.com/supabase/supabase/pull/55143)
+- TanStack Query: [respect queryKeyHashFn in usePrefetchQuery](https://github.com/TanStack/query/pull/12832)
+- React: [restore the singleton scope when replaying a suspended HostSingleton](https://github.com/react/react/pull/37630)
+- Metabase: [setup modal unmounts before its ready state renders](https://github.com/metabase/metabase/pull/82245)
+- Supabase typegen: JSON columns in the Python generator, [ported with credit](https://github.com/supabase/sdk/pull/124)
 
-### Contact Me
+**Works with:** TypeScript, React, Next.js, Node, Postgres, Supabase, Playwright, Vitest
 
-[![(Website)](https://img.shields.io/badge/Website-H.Zahar-9cf.svg?&style=for-the-badge&logo=WebMoney)](https://hzahar.com/)
-[![(X)](https://img.shields.io/badge/Twitter-@HZaharR-9cf.svg?&style=for-the-badge&logo=X)](https://twitter.com/hzaharr)
-<br />
-
-### Languages and Tools
-
-<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/bootstrap/bootstrap.png" />
-<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-<img align="left" alt="React" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" />
-<img align="left" alt="Node.js" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />
-<img align="left" alt="MongoDB" width="26px" src="https://github.com/mongodb-js/leaf/blob/master/dist/mongodb-leaf_128x128.png" />
-<img align="left" alt="C" width="26px" src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/c.svg" />
-<img align="left" alt="C++" width="26px" src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/cpp.svg" />
-<img align="left" alt="C++" width="26px" src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/csharp.svg" />
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="Terminal" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />
-<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/git.svg" />
-<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
-<br />
-<br />
-<br />
-<hr />
-
-### GitHub Stats
-
-<!-- ![Hassan Zahar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=h-zahar&count_private=true) -->
-<!-- ![Hassan Zahar's Profile Views](https://gpvc.arturio.dev/h-zahar)<br /> -->
-<!-- ![Hassan Zahar's Top Languages](https://h-zahar-readme-stats.vercel.app/api/top-langs/?username=h-zahar) -->
-![Hassan Zahar's GitHub Stats](https://github-readme-streak-stats-peach.vercel.app/stats-card)<br />
-![Hassan Zahar's GitHub Streak Stats](https://github-readme-streak-stats-peach.vercel.app?user=h-zahar)
-<!-- ![Hassan Zahar's GitHub Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=h-zahar) >
-
-<!-- <details>
-<summary>
-  <strong>Activity Graph</strong>
-</summary><br />
-
-![Hassan Zahar's GitHub Activity Graph](https://github-activity-graph-deploy.herokuapp.com/graph?username=h-zahar)
-
-</details> -->
-<!-- <br /> -->
+[hzahar.com](https://hzahar.com) · [dev.to](https://dev.to/hzahar) · [X](https://x.com/hzaharr)
