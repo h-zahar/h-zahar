@@ -4,8 +4,8 @@ Product engineer, shipping to 2M+ users in prod.
 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind&perline=5" alt="TypeScript, JavaScript, React, Next.js, Tailwind" />
-  <br />
   <img src="https://skillicons.dev/icons?i=nodejs,php,postgres,supabase,git,vercel&perline=6" alt="Node.js, PHP, PostgreSQL, Supabase, Git, Vercel" />
+  <br />
   <br />
   <img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" alt="Hono" />
   <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
