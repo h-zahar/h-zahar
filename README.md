@@ -4,6 +4,7 @@ Product engineer, shipping to 2M+ users in prod.
 
 **Bugs I dug to the root cause and fixed upstream across Supabase, React, TanStack core orgs and libraries**
 - react-hook-form [#14121](https://github.com/react-hook-form/react-hook-form/pull/14121) · merged · `dirtyFields` broken by File defaults
+- react-hook-form [#14127](https://github.com/react-hook-form/react-hook-form/pull/14127) · merged · `useFieldArray` rules stopped validating after a StrictMode remount
 - Supabase postgres-meta [#1129](https://github.com/supabase/postgres-meta/pull/1129) · generated pydantic models rejected every JSON column; ported into the Supabase SDK with credit
 - React [#37630](https://github.com/react/react/pull/37630) · server-rendered `<body>` thrown away when `<head>` suspends during hydration
 - React [#37651](https://github.com/react/react/pull/37651) · `view-transition-class` lost after a suspended reveal
