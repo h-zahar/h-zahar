@@ -2,6 +2,13 @@
 
 Product engineer, shipping to 2M+ users in prod.
 
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,nodejs,tailwind,postgres,supabase,php&perline=7" alt="TypeScript, React, Node.js, Tailwind, PostgreSQL, Supabase, PHP" />
+</p>
+<p>
+  <img src="https://github-readme-streak-stats-peach.vercel.app/stats-card" alt="GitHub activity: commits, pull requests and repos contributed to" />
+</p>
+
 **Bugs I dug to the root cause and fixed upstream across Supabase, React, TanStack core orgs and libraries**
 - react-hook-form [#14121](https://github.com/react-hook-form/react-hook-form/pull/14121) · merged · `dirtyFields` broken by File defaults
 - react-hook-form [#14127](https://github.com/react-hook-form/react-hook-form/pull/14127) · merged · `useFieldArray` rules stopped validating after a StrictMode remount
