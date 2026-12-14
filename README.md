@@ -3,7 +3,16 @@
 Product engineer, shipping to 2M+ users in prod.
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,react,nodejs,tailwind,postgres,supabase,php&perline=7" alt="TypeScript, React, Node.js, Tailwind, PostgreSQL, Supabase, PHP" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind&perline=5" alt="TypeScript, JavaScript, React, Next.js, Tailwind" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=nodejs,php,postgres,supabase,git,vercel&perline=6" alt="Node.js, PHP, PostgreSQL, Supabase, Git, Vercel" />
+  <br />
+  <img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" alt="Hono" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" alt="Zustand" />
+  <img src="https://img.shields.io/badge/RevenueCat-F2545B?style=flat-square&logo=revenuecat&logoColor=white" alt="RevenueCat" />
+  <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude API" />
+  <img src="https://img.shields.io/badge/OpenAI-000000?style=flat-square" alt="OpenAI" />
 </p>
 <p>
   <img src="https://github-readme-streak-stats-peach.vercel.app/stats-card" alt="GitHub activity: commits, pull requests and repos contributed to" />
@@ -29,4 +38,8 @@ Product engineer, shipping to 2M+ users in prod.
 - Happy to team up on something real
 - Can't pick between tea and coffee. Can you?
 
-[hzahar.com](https://hzahar.com) · [dev.to](https://dev.to/hzahar) · [X](https://x.com/hzaharr)
+<p>
+  <a href="https://www.linkedin.com/in/h-zahar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTQuOTggMy41QzQuOTggNC44OCAzLjg3IDYgMi41IDZTMCA0Ljg4IDAgMy41IDEuMTIgMSAyLjUgMXMyLjQ4IDEuMTIgMi40OCAyLjV6TS4yMiA4aDQuNTZ2MTRILjIyVjh6bTcuNSAwaDQuMzd2MS45MmguMDZjLjYxLTEuMTUgMi4xLTIuMzYgNC4zMi0yLjM2IDQuNjIgMCA1LjQ3IDMuMDQgNS40NyA3djcuNDRoLTQuNTZ2LTYuNmMwLTEuNTctLjAzLTMuNi0yLjItMy42LTIuMiAwLTIuNTMgMS43Mi0yLjUzIDMuNDlWMjJINy43MlY4eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>
+  <a href="https://x.com/hzaharr"><img src="https://img.shields.io/badge/@hzaharr-000000?style=for-the-badge&logo=x&logoColor=white" alt="X: @hzaharr" /></a>
+  <a href="https://hzahar.com"><img src="https://img.shields.io/badge/hzahar.com-111111?style=for-the-badge" alt="hzahar.com" /></a>
+</p>
