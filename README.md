@@ -38,6 +38,7 @@ Product engineer, shipping to 2M+ users in prod.
 - Happy to team up on something real
 - Can't pick between tea and coffee. Can you?
 
+**Contact me ↓**
 <p>
   <a href="https://hzahar.com"><img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&color=green" alt="hzahar.com" /></a>
   <a href="https://x.com/hzaharr"><img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white&color=orange" alt="X: @hzaharr" /></a>
