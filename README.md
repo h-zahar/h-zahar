@@ -18,17 +18,16 @@ Product engineer, shipping to 2M+ users in prod.
   <img src="https://github-readme-streak-stats-peach.vercel.app/stats-card" alt="GitHub activity: commits, pull requests and repos contributed to" />
 </p>
 
-**Bugs I dug to the root cause and fixed upstream across Supabase, React, TanStack core orgs and libraries**
+**Bugs I dug to the root cause and fixed upstream across pnpm, React Hook Form, Supabase, React and TanStack**
+- pnpm [#18930](https://github.com/pnpm/pnpm/pull/18930) · merged · `version from-git` accepted loose tags like `v1.2.0beta` and wrote a mangled version
+- pnpm [#19174](https://github.com/pnpm/pnpm/pull/19174) · merged · `pnpm version` bumped invalid versions like `1.2.0beta` instead of rejecting them
+- pnpm [#19176](https://github.com/pnpm/pnpm/pull/19176) · merged · `list --dev` and `why --dev` showed optional dependencies
 - react-hook-form [#14121](https://github.com/react-hook-form/react-hook-form/pull/14121) · merged · `dirtyFields` broken by File defaults
 - react-hook-form [#14127](https://github.com/react-hook-form/react-hook-form/pull/14127) · merged · `useFieldArray` rules stopped validating after a StrictMode remount
-- pnpm [#18930](https://github.com/pnpm/pnpm/pull/18930) · merged · `version from-git` accepted loose tags like `v1.2.0beta` and wrote a mangled version
 - Supabase postgres-meta [#1129](https://github.com/supabase/postgres-meta/pull/1129) · generated pydantic models rejected every JSON column; ported into the Supabase SDK with credit
 - React [#37630](https://github.com/react/react/pull/37630) · server-rendered `<body>` thrown away when `<head>` suspends during hydration
 - React [#37651](https://github.com/react/react/pull/37651) · `view-transition-class` lost after a suspended reveal
 - TanStack Query [#12832](https://github.com/TanStack/query/pull/12832) · prefetch hooks ignored a custom `queryKeyHashFn`
-- Supabase Studio [#55143](https://github.com/supabase/supabase/pull/55143) · SQL error highlighted one line too low
-- postgres-meta [#1151](https://github.com/supabase/postgres-meta/pull/1151) · `end()` resolved before the pool closed
-- Metabase [#82245](https://github.com/metabase/metabase/pull/82245) · AI setup modal unmounted itself mid-flow
 
 **Building**
 - [Thrum](https://www.thrum.run) · workflows, forms and CRM for small businesses, solo
