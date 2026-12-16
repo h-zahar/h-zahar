@@ -19,11 +19,11 @@ Product engineer, shipping to 2M+ users in prod.
 </p>
 
 **Bugs I dug to the root cause and fixed upstream across pnpm, React Hook Form, Supabase, React and TanStack**
-- pnpm [#18930](https://github.com/pnpm/pnpm/pull/18930) · merged · `version from-git` accepted loose tags like `v1.2.0beta` and wrote a mangled version
-- pnpm [#19174](https://github.com/pnpm/pnpm/pull/19174) · merged · `pnpm version` bumped invalid versions like `1.2.0beta` instead of rejecting them
 - pnpm [#19176](https://github.com/pnpm/pnpm/pull/19176) · merged · `list --dev` and `why --dev` showed optional dependencies
-- react-hook-form [#14121](https://github.com/react-hook-form/react-hook-form/pull/14121) · merged · `dirtyFields` broken by File defaults
+- pnpm [#19174](https://github.com/pnpm/pnpm/pull/19174) · merged · `pnpm version` bumped invalid versions like `1.2.0beta` instead of rejecting them
+- pnpm [#18930](https://github.com/pnpm/pnpm/pull/18930) · merged · `version from-git` accepted loose tags like `v1.2.0beta` and wrote a mangled version
 - react-hook-form [#14127](https://github.com/react-hook-form/react-hook-form/pull/14127) · merged · `useFieldArray` rules stopped validating after a StrictMode remount
+- react-hook-form [#14121](https://github.com/react-hook-form/react-hook-form/pull/14121) · merged · `dirtyFields` broken by File defaults
 - Supabase postgres-meta [#1129](https://github.com/supabase/postgres-meta/pull/1129) · generated pydantic models rejected every JSON column; ported into the Supabase SDK with credit
 - React [#37630](https://github.com/react/react/pull/37630) · server-rendered `<body>` thrown away when `<head>` suspends during hydration
 - React [#37651](https://github.com/react/react/pull/37651) · `view-transition-class` lost after a suspended reveal
