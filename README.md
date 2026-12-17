@@ -18,7 +18,9 @@ Product engineer, shipping to 2M+ users in prod.
   <img src="https://github-readme-streak-stats-peach.vercel.app/stats-card" alt="GitHub activity: commits, pull requests and repos contributed to" />
 </p>
 
-**Bugs I dug to the root cause and fixed upstream across pnpm, React Hook Form, Supabase, React and TanStack**
+**Pull requests I root-caused and sent upstream to three.js, NestJS, pnpm, React Hook Form, Supabase, React and TanStack**
+- three.js [#36024](https://github.com/mrdoob/three.js/pull/36024) · merged · `CapsuleGeometry` mapped every pole triangle one segment off, so the caps rendered twisted
+- NestJS [#18953](https://github.com/nestjs/nest/pull/18953) · merged · on Fastify, middleware skipped `/` when the root path was excluded from the global prefix
 - pnpm [#19176](https://github.com/pnpm/pnpm/pull/19176) · merged · `list --dev` and `why --dev` showed optional dependencies
 - pnpm [#19174](https://github.com/pnpm/pnpm/pull/19174) · merged · `pnpm version` bumped invalid versions like `1.2.0beta` instead of rejecting them
 - pnpm [#18930](https://github.com/pnpm/pnpm/pull/18930) · merged · `version from-git` accepted loose tags like `v1.2.0beta` and wrote a mangled version
