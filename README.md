@@ -18,7 +18,8 @@ Product engineer, shipping to 2M+ users in prod.
   <img src="https://github-readme-streak-stats-peach.vercel.app/stats-card" alt="GitHub activity: commits, pull requests and repos contributed to" />
 </p>
 
-**Pull requests I root-caused and sent upstream to three.js, NestJS, React Hook Form and more**
+**Pull requests I root-caused and sent upstream to React, three.js, NestJS and more**
+- React [#37630](https://github.com/react/react/pull/37630) · merged · server-rendered `<body>` thrown away when `<head>` suspends during hydration
 - three.js [#36024](https://github.com/mrdoob/three.js/pull/36024) · merged · `CapsuleGeometry` mapped every pole triangle one segment off, so the caps rendered twisted
 - NestJS [#18953](https://github.com/nestjs/nest/pull/18953) · merged · on Fastify, middleware skipped `/` when the root path was excluded from the global prefix
 - React Hook Form [#14127](https://github.com/react-hook-form/react-hook-form/pull/14127) · merged · `useFieldArray` rules stopped validating after a StrictMode remount
@@ -28,7 +29,6 @@ Product engineer, shipping to 2M+ users in prod.
 - pnpm [#18930](https://github.com/pnpm/pnpm/pull/18930) · merged · `version from-git` accepted loose tags like `v1.2.0beta` and wrote a mangled version
 - Solid [#5446](https://github.com/solidjs/solid/pull/5446) · merged · on the server, `reconcile` never shortened arrays, so SSR `<For>` rendered stale rows
 - Supabase postgres-meta [#1129](https://github.com/supabase/postgres-meta/pull/1129) · generated pydantic models rejected every JSON column; ported into the Supabase SDK with credit
-- React [#37630](https://github.com/react/react/pull/37630) · server-rendered `<body>` thrown away when `<head>` suspends during hydration
 
 **Building**
 - [Thrum](https://www.thrum.run) · workflows, forms and CRM for small businesses, solo
