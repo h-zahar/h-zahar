@@ -15,7 +15,7 @@ Product engineer, shipping to 2M+ users in prod.
   <img src="https://img.shields.io/badge/OpenAI-000000?style=flat-square" alt="OpenAI" />
 </p>
 <p>
-  <img src="https://github-readme-streak-stats-peach.vercel.app/stats-card" alt="GitHub activity: commits, pull requests and repos contributed to" />
+  <img src="https://github-readme-streak-stats-peach.vercel.app/stats-card" alt="GitHub activity: commits, public pull requests and public repos contributed to" />
 </p>
 
 **Pull requests I root-caused and sent upstream to React, three.js, NestJS and more**
