@@ -21,6 +21,7 @@ Product engineer, shipping to 2M+ users in prod.
 **Pull requests I root-caused and sent upstream to React, three.js, NestJS and more**
 - React [#37630](https://github.com/react/react/pull/37630) · merged · server-rendered `<body>` thrown away when `<head>` suspends during hydration
 - three.js [#36024](https://github.com/mrdoob/three.js/pull/36024) · merged · `CapsuleGeometry` mapped every pole triangle one segment off, so the caps rendered twisted
+- NestJS [#19017](https://github.com/nestjs/nest/pull/19017) · merged · gRPC stream handlers hung with nothing logged under a global `ValidationPipe` with `transform` on
 - NestJS [#18971](https://github.com/nestjs/nest/pull/18971) · merged · `overrideModule()` broke `compile()` when another module re-exported the overridden module
 - NestJS [#18953](https://github.com/nestjs/nest/pull/18953) · merged · on Fastify, middleware skipped `/` when the root path was excluded from the global prefix
 - React Hook Form [#14127](https://github.com/react-hook-form/react-hook-form/pull/14127) · merged · `useFieldArray` rules stopped validating after a StrictMode remount
