@@ -30,8 +30,9 @@ Product engineer, shipping to 2M+ users in prod.
 - **pnpm** [#19176](https://github.com/pnpm/pnpm/pull/19176) · `list --dev` and `why --dev` showed optional dependencies
 - **Solid** [#5446](https://github.com/solidjs/solid/pull/5446) · on the server, `reconcile` never shortened arrays, so SSR `<For>` rendered stale rows
 
+<table><tr><td>
 <details>
-<summary>10 more</summary>
+<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/h-zahar/h-zahar/readme-layout/assets/toggle-light.svg"><img src="https://raw.githubusercontent.com/h-zahar/h-zahar/readme-layout/assets/toggle-dark.svg" width="80%" height="16" alt="Show more or show less"></picture></summary>
 
 - **NestJS** [#18971](https://github.com/nestjs/nest/pull/18971) · `overrideModule()` broke `compile()` when another module re-exported the overridden module
 - **NestJS** [#18953](https://github.com/nestjs/nest/pull/18953) · on Fastify, middleware skipped `/` when the root path was excluded from the global prefix
@@ -45,6 +46,7 @@ Product engineer, shipping to 2M+ users in prod.
 - **Supabase postgres-meta** [#1129](https://github.com/supabase/postgres-meta/pull/1129) · generated pydantic models rejected every JSON column; ported into the Supabase SDK with credit
 
 </details>
+</td></tr></table>
 
 **Building**
 - [Thrum](https://www.thrum.run) · workflows, forms and CRM for small businesses, solo
