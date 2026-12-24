@@ -56,7 +56,7 @@ Product engineer, shipping to 2M+ users in prod.
 - Can't pick between tea and coffee. Can you?
 
 <sub><b>Favorite languages, stack and tools</b></sub>
-<br>
+
 <picture><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,php,postgres,supabase,git,vercel&perline=11" width="293" alt="TypeScript, JavaScript, React, Next.js, Tailwind, Node.js, PHP, PostgreSQL, Supabase, Git, Vercel"></picture>
 <br>
 <sub>
