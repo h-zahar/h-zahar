@@ -3,16 +3,16 @@
 Product engineer, shipping to 2M+ users in prod.
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind&perline=5" alt="TypeScript, JavaScript, React, Next.js, Tailwind" />
-  <img src="https://skillicons.dev/icons?i=nodejs,php,postgres,supabase,git,vercel&perline=6" alt="Node.js, PHP, PostgreSQL, Supabase, Git, Vercel" />
+  <picture><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind&perline=5" alt="TypeScript, JavaScript, React, Next.js, Tailwind" /></picture>
+  <picture><img src="https://skillicons.dev/icons?i=nodejs,php,postgres,supabase,git,vercel&perline=6" alt="Node.js, PHP, PostgreSQL, Supabase, Git, Vercel" /></picture>
   <br />
   <br />
-  <img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" alt="Hono" />
-  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
-  <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" alt="Zustand" />
-  <img src="https://img.shields.io/badge/RevenueCat-F2545B?style=flat-square&logo=revenuecat&logoColor=white" alt="RevenueCat" />
-  <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude API" />
-  <img src="https://img.shields.io/badge/OpenAI-000000?style=flat-square" alt="OpenAI" />
+  <picture><img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" alt="Hono" /></picture>
+  <picture><img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" /></picture>
+  <picture><img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" alt="Zustand" /></picture>
+  <picture><img src="https://img.shields.io/badge/RevenueCat-F2545B?style=flat-square&logo=revenuecat&logoColor=white" alt="RevenueCat" /></picture>
+  <picture><img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude API" /></picture>
+  <picture><img src="https://img.shields.io/badge/OpenAI-000000?style=flat-square" alt="OpenAI" /></picture>
 </p>
 <p>
   <img src="https://github-readme-streak-stats-peach.vercel.app/stats-card" alt="GitHub activity: commits, public pull requests and public repos contributed to" />
