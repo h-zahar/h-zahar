@@ -31,6 +31,7 @@ Product engineer, shipping to 2M+ users in prod.
 - pnpm [#18930](https://github.com/pnpm/pnpm/pull/18930) · merged · `version from-git` accepted loose tags like `v1.2.0beta` and wrote a mangled version
 - Solid [#5524](https://github.com/solidjs/solid/pull/5524) · merged · in `html` templates, a bare `prop:checked` wrote a literal attribute instead of setting the property
 - Solid [#5446](https://github.com/solidjs/solid/pull/5446) · merged · on the server, `reconcile` never shortened arrays, so SSR `<For>` rendered stale rows
+- Mantine [#9637](https://github.com/mantinedev/mantine/pull/9637) · merged · form rows lost track of their touched state when the list was added to, removed from or reordered
 - Babylon.js [#19458](https://github.com/BabylonJS/Babylon.js/pull/19458) · merged · `Vector2` and `Size` animations were saved without their values and threw on load
 - Babylon.js [#19431](https://github.com/BabylonJS/Babylon.js/pull/19431) · merged · compressed textures were skipped when the URL had a dot outside the file name
 - Supabase postgres-meta [#1129](https://github.com/supabase/postgres-meta/pull/1129) · generated pydantic models rejected every JSON column; ported into the Supabase SDK with credit
