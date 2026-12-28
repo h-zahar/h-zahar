@@ -79,4 +79,4 @@ Product engineer, shipping to 2M+ users in prod.
   <picture><img src="https://img.shields.io/badge/OpenAI-000000?style=flat-square" height="13" alt="OpenAI"></picture>
 </sub>
 
-<picture><img src="https://github-readme-streak-stats-peach.vercel.app/stats-card" width="165" alt="GitHub activity: commits, public pull requests and public repos contributed to"></picture>
+<picture><img src="https://github-readme-streak-stats-peach.vercel.app/stats-card" width="200" alt="GitHub activity: commits, public pull requests and public repos contributed to"></picture>
