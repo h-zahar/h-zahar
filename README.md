@@ -67,17 +67,4 @@ Product engineer, shipping to 2M+ users in prod.
 - Happy to team up on something real
 - Can't pick between tea and coffee. Can you?
 
-<sub><b>Favorite languages, stack and tools</b></sub>
-
-<picture><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,php,postgres,supabase,git,vercel&perline=11" width="293" alt="TypeScript, JavaScript, React, Next.js, Tailwind, Node.js, PHP, PostgreSQL, Supabase, Git, Vercel"></picture>
-<br>
-<sub>
-  <picture><img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" height="13" alt="Hono"></picture>
-  <picture><img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" height="13" alt="Expo"></picture>
-  <picture><img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" height="13" alt="Zustand"></picture>
-  <picture><img src="https://img.shields.io/badge/RevenueCat-F2545B?style=flat-square&logo=revenuecat&logoColor=white" height="13" alt="RevenueCat"></picture>
-  <picture><img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white" height="13" alt="Claude API"></picture>
-  <picture><img src="https://img.shields.io/badge/OpenAI-000000?style=flat-square" height="13" alt="OpenAI"></picture>
-</sub>
-
 <picture><img src="https://github-readme-streak-stats-peach.vercel.app/stats-card" width="200" alt="GitHub activity: commits, public pull requests and public repos contributed to"></picture>
