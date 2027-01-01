@@ -61,7 +61,6 @@ Product engineer, shipping to 2M+ users in prod.
 
 **Building**
 - [Thrum](https://www.thrum.run) · workflows, forms and CRM for small businesses, solo
-- A page-turn engine that runs on the compositor · not public yet
 
 **About me**
 - Formidable learner, high agency builder
